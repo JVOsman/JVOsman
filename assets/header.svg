@@ -5,12 +5,12 @@
     text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
     .name { font-size: 56px; font-weight: 700; fill: #f4f1e8; letter-spacing: -1.2px; }
     .sub { font-size: 24px; fill: #a9b4c0; }
-    .role { font-size: 22px; font-weight: 600; fill: #ffb454; opacity: 0; animation: role 15s infinite; }
-    .r2 { animation-delay: 3s } .r3 { animation-delay: 6s } .r4 { animation-delay: 9s } .r5 { animation-delay: 12s }
+    .role { font-size: 22px; font-weight: 600; fill: #ffb454; opacity: 0; animation: role 21s infinite; }
+    .r2 { animation-delay: 3s } .r3 { animation-delay: 6s } .r4 { animation-delay: 9s } .r5 { animation-delay: 12s } .r6 { animation-delay: 15s } .r7 { animation-delay: 18s }
     @keyframes role {
       0% { opacity: 0; transform: translateY(12px) }
-      3%, 17% { opacity: 1; transform: translateY(0) }
-      20%, 100% { opacity: 0; transform: translateY(-12px) }
+      2%, 12.2% { opacity: 1; transform: translateY(0) }
+      14.2%, 100% { opacity: 0; transform: translateY(-12px) }
     }
     .b { transform-box: fill-box; transform-origin: left center; animation: grow 9s cubic-bezier(.2,.8,.2,1) infinite both; }
     @keyframes grow { 0% { transform: scaleX(0) } 8%, 92% { transform: scaleX(1) } 100% { transform: scaleX(0) } }
@@ -35,10 +35,12 @@
   <text class="sub" x="50" y="182">Full-stack geliştirici</text>
   <g>
     <text class="role r1" x="50" y="232">Web siteleri ve uygulamaları</text>
-    <text class="role r2" x="50" y="232">Android ve iOS uygulamaları</text>
-    <text class="role r3" x="50" y="232">API ve backend servisleri</text>
-    <text class="role r4" x="50" y="232">Otomatik testler ve CI</text>
-    <text class="role r5" x="50" y="232">3D tarayıcı oyunları</text>
+    <text class="role r2" x="50" y="232">Mobil uygulamalar</text>
+    <text class="role r3" x="50" y="232">Backend ve API</text>
+    <text class="role r4" x="50" y="232">Yapay zeka</text>
+    <text class="role r5" x="50" y="232">Siber güvenlik</text>
+    <text class="role r6" x="50" y="232">Test ve otomasyon</text>
+    <text class="role r7" x="50" y="232">Proje yöneticiliği</text>
   </g>
 
   <!-- web sayfası -->
