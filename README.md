@@ -1,31 +1,28 @@
-<img src="assets/header.svg" width="100%" alt="Osman Ceylan, full-stack geliştirici. Web, mobil, backend, yapay zeka, siber güvenlik, test ve proje yönetimi.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+  <img src="assets/hero.webp" width="100%" alt="Osman Ceylan yazılı bir duvarın önünde çalışma masası: sunucu, web sitesi açık dizüstü, kod ve test ekranı, tasarım tableti, mobil uygulama, proje planı, asma kilit ve yapay zeka çipi.">
+</picture>
 
-Web siteleri, mobil uygulamalar ve bunların arkasında çalışan sistemler geliştiriyorum.
+## Full-stack geliştirici
 
-## Uzmanlık alanlarım
+Bir ürünü fikir aşamasından yayına kadar uçtan uca geliştiriyorum. Planlama, tasarım, kod, test, güvenlik ve sunucu tarafının hepsinde çalışıyorum.
 
-**Yazılım**
-
-- Web siteleri ve web uygulamaları
-- Mobil uygulamalar
-- Backend ve API
-- Yapay zeka
-- Siber güvenlik
-- Test ve otomasyon
-
-**Kod dışında**
-
-- Proje yöneticiliği
-- Planlama ve ekip koordinasyonu
+- **Proje yöneticiliği:** işi planlamak, önceliklendirmek ve zamanında teslim etmek
+- **Tasarım:** sade, anlaşılır ve her ekrana uyan arayüzler
+- **Web ve mobil:** web siteleri, web uygulamaları ve mobil uygulamalar
+- **Backend:** API, veritabanı ve sistem mimarisi
+- **Yapay zeka:** ürünlere akıllı özellikler eklemek ve işleri otomatikleştirmek
+- **Siber güvenlik:** güvenli kod, erişim kontrolü ve açık taraması
+- **Test:** hataları kullanıcıya ulaşmadan yakalayan otomatik testler
+- **Yayın ve sunucu:** kurulum, otomatik yayın, izleme ve bakım
 
 ## Diller
 
 <img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,c,cpp" height="48" alt="TypeScript, JavaScript, Python, Go, Rust, C, C++">
 <img src="https://skillicons.dev/icons?i=cs,java,php,dart,html,css,bash" height="48" alt="C#, Java, PHP, Dart, HTML, CSS, Bash">
 
-## Teknolojiler
+## Araçlar
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,flutter,laravel,nestjs,prisma" height="48" alt="React, Tailwind CSS, Vite, Flutter, Laravel, NestJS, Prisma">
-<img src="https://skillicons.dev/icons?i=postgres,redis,firebase,docker,nginx,githubactions,git" height="48" alt="PostgreSQL, Redis, Firebase, Docker, Nginx, GitHub Actions, Git">
-
-<img src="assets/pipeline.svg" width="100%" alt="Kod, lint, test, build ve yayın adımlarından geçen animasyonlu hat">
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,flutter,laravel,nestjs" height="48" alt="React, Tailwind CSS, Vite, Node.js, Flutter, Laravel, NestJS">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,docker,nginx,linux" height="48" alt="PostgreSQL, MySQL, Redis, Firebase, Docker, Nginx, Linux">
+<img src="https://skillicons.dev/icons?i=figma,opencv,githubactions,git" height="48" alt="Figma, OpenCV, GitHub Actions, Git">
