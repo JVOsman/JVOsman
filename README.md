@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
-  <img src="assets/hero.webp" width="100%" alt="Osman Ceylan yazılı bir duvarın önünde çalışma masası: sunucu, web sitesi açık dizüstü, kod ve test ekranı, tasarım tableti, mobil uygulama, proje planı, asma kilit ve yapay zeka çipi.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/desk-still.webp">
+  <img src="assets/desk.webp" width="100%" alt="Osman Ceylan yazılı bir duvarın önünde çalışma masası: sunucu, web sitesi açık dizüstü, kod ve test ekranı, tasarım tableti, mobil uygulama, proje planı, asma kilit ve yapay zeka çipi.">
 </picture>
 
 ## Full-stack geliştirici
