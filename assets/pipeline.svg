@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" role="img" aria-labelledby="t">
+  <title id="t">Kod, lint, test, build ve yayın adımlarından sırayla geçen animasyonlu CI hattı</title>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 21px; font-weight: 600; fill: #d5dbe1; text-anchor: middle; }
+    .line { stroke-dasharray: 720; animation: run 8s linear infinite both; }
+    @keyframes run { 0%, 5% { stroke-dashoffset: 720 } 65%, 94% { stroke-dashoffset: 0; opacity: 1 } 99% { stroke-dashoffset: 0; opacity: 0 } 100% { stroke-dashoffset: 720; opacity: 0 } }
+    .ok { transform-box: fill-box; transform-origin: center; animation: 8s infinite both; }
+    .n1 { animation-name: k1 } .n2 { animation-name: k2 } .n3 { animation-name: k3 } .n4 { animation-name: k4 } .n5 { animation-name: k5 }
+    @keyframes k1 { 0%, 2% { opacity: 0; transform: scale(.4) } 5%, 94% { opacity: 1; transform: scale(1) } 99%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes k2 { 0%, 18% { opacity: 0; transform: scale(.4) } 21%, 94% { opacity: 1; transform: scale(1) } 99%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes k3 { 0%, 33% { opacity: 0; transform: scale(.4) } 36%, 94% { opacity: 1; transform: scale(1) } 99%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes k4 { 0%, 48% { opacity: 0; transform: scale(.4) } 51%, 94% { opacity: 1; transform: scale(1) } 99%, 100% { opacity: 0; transform: scale(1) } }
+    @keyframes k5 { 0%, 63% { opacity: 0; transform: scale(.4) } 66%, 94% { opacity: 1; transform: scale(1) } 99%, 100% { opacity: 0; transform: scale(1) } }
+    @media (prefers-reduced-motion: reduce) { .line, .ok { animation: none } .line { stroke-dashoffset: 0 } }
+  </style>
+  <rect width="900" height="150" rx="16" fill="#11161d"/>
+  <path d="M90 58h720" stroke="#33404e" stroke-width="4"/>
+  <path class="line" d="M90 58h720" stroke="#3ccf8e" stroke-width="4"/>
+  <g fill="#1b232d" stroke="#4a5a6b" stroke-width="3">
+    <circle cx="90" cy="58" r="20"/><circle cx="270" cy="58" r="20"/><circle cx="450" cy="58" r="20"/><circle cx="630" cy="58" r="20"/><circle cx="810" cy="58" r="20"/>
+  </g>
+  <g fill="none" stroke="#0b2a1d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g class="ok n1"><circle cx="90" cy="58" r="22" fill="#3ccf8e" stroke="none"/><path d="M81 58l7 7 12-13"/></g>
+    <g class="ok n2"><circle cx="270" cy="58" r="22" fill="#3ccf8e" stroke="none"/><path d="M261 58l7 7 12-13"/></g>
+    <g class="ok n3"><circle cx="450" cy="58" r="22" fill="#3ccf8e" stroke="none"/><path d="M441 58l7 7 12-13"/></g>
+    <g class="ok n4"><circle cx="630" cy="58" r="22" fill="#3ccf8e" stroke="none"/><path d="M621 58l7 7 12-13"/></g>
+    <g class="ok n5"><circle cx="810" cy="58" r="22" fill="#3ccf8e" stroke="none"/><path d="M801 58l7 7 12-13"/></g>
+  </g>
+  <text x="90" y="118">Kod</text><text x="270" y="118">Lint</text><text x="450" y="118">Test</text><text x="630" y="118">Build</text><text x="810" y="118">Yayın</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="t d">
+  <title id="t">Osman Ceylan, full-stack geliştirici</title>
+  <desc id="d">Solda isim ve dönüşümlü uzmanlık alanları, sağda kendi kendine kurulan bir web sayfası ve mobil uygulama çizimi.</desc>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .name { font-size: 56px; font-weight: 700; fill: #f4f1e8; letter-spacing: -1.2px; }
+    .sub { font-size: 24px; fill: #a9b4c0; }
+    .role { font-size: 22px; font-weight: 600; fill: #ffb454; opacity: 0; animation: role 15s infinite; }
+    .r2 { animation-delay: 3s } .r3 { animation-delay: 6s } .r4 { animation-delay: 9s } .r5 { animation-delay: 12s }
+    @keyframes role {
+      0% { opacity: 0; transform: translateY(12px) }
+      3%, 17% { opacity: 1; transform: translateY(0) }
+      20%, 100% { opacity: 0; transform: translateY(-12px) }
+    }
+    .b { transform-box: fill-box; transform-origin: left center; animation: grow 9s cubic-bezier(.2,.8,.2,1) infinite both; }
+    @keyframes grow { 0% { transform: scaleX(0) } 8%, 92% { transform: scaleX(1) } 100% { transform: scaleX(0) } }
+    .c { transform-box: fill-box; transform-origin: center; animation: pop 9s cubic-bezier(.2,.8,.2,1) infinite both; }
+    @keyframes pop { 0% { opacity: 0; transform: translateY(14px) } 7%, 92% { opacity: 1; transform: translateY(0) } 100% { opacity: 0; transform: translateY(0) } }
+    .phone { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-7px) } }
+    .tick { stroke-dasharray: 30; animation: tick 9s infinite both; }
+    @keyframes tick { 0%, 32% { stroke-dashoffset: 30 } 38%, 92% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 30 } }
+    .badge { transform-box: fill-box; transform-origin: center; animation: badge 9s infinite both; }
+    @keyframes badge { 0%, 28% { transform: scale(0) } 33% { transform: scale(1.15) } 36%, 94% { transform: scale(1) } 100% { transform: scale(0) } }
+    @media (prefers-reduced-motion: reduce) {
+      .role, .b, .c, .phone, .tick, .badge { animation: none }
+      .r1 { opacity: 1 }
+      .tick { stroke-dashoffset: 0 }
+    }
+  </style>
+
+  <rect width="900" height="330" rx="16" fill="#11161d"/>
+
+  <text class="name" x="48" y="140">Osman Ceylan</text>
+  <text class="sub" x="50" y="182">Full-stack geliştirici</text>
+  <g>
+    <text class="role r1" x="50" y="232">Web siteleri ve uygulamaları</text>
+    <text class="role r2" x="50" y="232">Android ve iOS uygulamaları</text>
+    <text class="role r3" x="50" y="232">API ve backend servisleri</text>
+    <text class="role r4" x="50" y="232">Otomatik testler ve CI</text>
+    <text class="role r5" x="50" y="232">3D tarayıcı oyunları</text>
+  </g>
+
+  <!-- web sayfası -->
+  <rect x="478" y="52" width="320" height="216" rx="10" fill="#1b232d" stroke="#33404e"/>
+  <path d="M478 80h320" stroke="#33404e"/>
+  <circle cx="496" cy="66" r="4" fill="#4a5a6b"/><circle cx="510" cy="66" r="4" fill="#4a5a6b"/><circle cx="524" cy="66" r="4" fill="#4a5a6b"/>
+  <rect x="546" y="60" width="150" height="12" rx="6" fill="#26313d"/>
+  <rect class="b" x="498" y="98" width="150" height="14" rx="3" fill="#f4f1e8" style="animation-delay:.2s"/>
+  <rect class="b" x="498" y="122" width="190" height="7" rx="3" fill="#4a5a6b" style="animation-delay:.4s"/>
+  <rect class="b" x="498" y="136" width="164" height="7" rx="3" fill="#4a5a6b" style="animation-delay:.55s"/>
+  <rect class="b" x="498" y="156" width="70" height="20" rx="5" fill="#ffb454" style="animation-delay:.75s"/>
+  <rect class="c" x="498" y="194" width="74" height="54" rx="6" fill="#2b5f8f" style="animation-delay:1s"/>
+  <rect class="c" x="582" y="194" width="74" height="54" rx="6" fill="#2f7a63" style="animation-delay:1.15s"/>
+  <rect class="c" x="666" y="194" width="74" height="54" rx="6" fill="#8a5a3c" style="animation-delay:1.3s"/>
+
+  <!-- telefon -->
+  <g class="phone">
+    <rect x="742" y="96" width="108" height="200" rx="17" fill="#0b0f14" stroke="#4a5a6b" stroke-width="2"/>
+    <rect x="780" y="105" width="32" height="5" rx="2.500" fill="#33404e"/>
+    <rect class="b" x="754" y="124" width="56" height="9" rx="3" fill="#f4f1e8" style="animation-delay:1.5s"/>
+    <rect class="c" x="754" y="144" width="84" height="46" rx="7" fill="#2b5f8f" style="animation-delay:1.7s"/>
+    <rect class="c" x="754" y="198" width="84" height="22" rx="6" fill="#1b232d" style="animation-delay:1.85s"/>
+    <rect class="c" x="754" y="226" width="84" height="22" rx="6" fill="#1b232d" style="animation-delay:2s"/>
+    <rect class="c" x="754" y="260" width="84" height="20" rx="10" fill="#ffb454" style="animation-delay:2.15s"/>
+  </g>
+
+  <!-- testler geçti -->
+  <g class="badge">
+    <circle cx="478" cy="268" r="19" fill="#3ccf8e" stroke="#11161d" stroke-width="5"/>
+  </g>
+  <path class="tick" d="M470 268l6 6 11-12" fill="none" stroke="#0b2a1d" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
